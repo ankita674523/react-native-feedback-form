@@ -1,0 +1,39 @@
+{
+  "name": "react-native-feedback-form",
+  "version": "1.0.0",
+  "description": "A React Native feedback form component that can be integrated into iOS native apps via CocoaPods or SPM",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR_USERNAME/react-native-feedback-form.git"
+  },
+  "bugs": {
+    "url": "https://github.com/YOUR_USERNAME/react-native-feedback-form/issues"
+  },
+  "homepage": "https://github.com/YOUR_USERNAME/react-native-feedback-form#readme",
+  "keywords": [
+    "react-native",
+    "ios",
+    "feedback",
+    "form",
+    "cocoapods",
+    "swift-package-manager",
+    "react-native-component",
+    "feedback-form",
+    "rating",
+    "survey"
+  ],
+  "author": "Your Name <your.email@example.com>",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": "*",
+    "react-native": "*"
+  },
+  "devDependencies": {
+    "react": "^18.2.0",
+    "react-native": "^0.72.0"
+  }
+}
